@@ -1,5 +1,4 @@
 import styles from './MainContent.module.css';
-import Tooltip from './Tooltip';
 
 interface Column { id: string; title: string; tasks: string[]; }
 interface MainContentProps { columns: Column[]; }
