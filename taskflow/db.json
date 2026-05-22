@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "name": "Admin"
+    },
+    {
+      "id": "2",
+      "email": "ali@taskflow.com",
+      "password": "ali123",
+      "name": "Ali"
+    },
+    {
+      "id": "3",
+      "email": "sara@taskflow.com",
+      "password": "sara123",
+      "name": "Sara"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "Site E-commerce",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "3",
+      "name": "API Backend",
+      "color": "#2ecc71"
+    },
+    {
+      "id": "c043",
+      "name": "hell",
+      "color": "#3498db"
+    },
+    {
+      "id": "b777",
+      "name": "flo",
+      "color": "#3498db"
+    },
+    {
+      "id": "8466",
+      "name": "gfgdg",
+      "color": "#3498db"
+    },
+    {
+      "id": "d625",
+      "name": "dgdgfdggd",
+      "color": "#3498db"
+    },
+    {
+      "id": "688a",
+      "name": "dfdgf",
+      "color": "#3498db"
+    },
+    {
+      "id": "be6e",
+      "name": "fgdfgdf",
+      "color": "#3498db"
+    },
+    {
+      "id": "6ce0",
+      "name": "fdfdf",
+      "color": "#3498db"
+    },
+    {
+      "id": "3a72",
+      "name": "dffdf",
+      "color": "#3498db"
+    },
+    {
+      "id": "be50",
+      "name": "gfdgdfgfdgdfdf",
+      "color": "#3498db"
+    },
+    {
+      "id": "a0d8",
+      "name": "ggg",
+      "color": "#3498db"
+    },
+    {
+      "id": "34be",
+      "name": "dfdgfddfg",
+      "color": "#3498db"
+    },
+    {
+      "id": "d025",
+      "name": "ddddd",
+      "color": "#3498db"
+    },
+    {
+      "id": "434b",
+      "name": "hello",
+      "color": "#3498db"
+    },
+    {
+      "id": "18c2",
+      "name": "hi",
+      "color": "#3498db"
+    },
+    {
+      "id": "dca4",
+      "name": "hi",
+      "color": "#3498db"
+    }
+  ],
+  "columns": [
+    {
+      "id": "todo",
+      "title": "À Faire",
+      "tasks": [
+        "Maquettes UI",
+        "Specs techniques"
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "En Cours",
+      "tasks": [
+        "API Auth",
+        "Page Login"
+      ]
+    },
+    {
+      "id": "done",
+      "title": "Terminé",
+      "tasks": [
+        "Setup projet",
+        "Config ESLint"
+      ]
+    }
+  ]
+}
